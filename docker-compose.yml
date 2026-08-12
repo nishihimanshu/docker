@@ -1,0 +1,15 @@
+version: '3'
+services:
+  one:
+    image: ubuntu
+    command: /bin/bash -c "while true; do echo 'hello'; sleep 5; done"
+    deploy:
+      replicas: 1
+    restart: always
+  two:
+    image: ubuntu
+    command: /bin/bash -c "while true; do echo 'hi'; sleep 5; done"
+    deploy:
+      replicas: 1
+    restart: always
+
